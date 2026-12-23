@@ -1,0 +1,6 @@
+{
+  "name": "BUGAPP-004",
+  "description": "The Bug Orchestra — an interactive browser-native Web Audio concert experience. Release 004 of 1,000 (000–999). Bugs are free !!!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

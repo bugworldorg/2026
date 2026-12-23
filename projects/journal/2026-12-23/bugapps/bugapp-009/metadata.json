@@ -1,0 +1,6 @@
+{
+  "name": "BUGAPP-009",
+  "description": "BUGAPP-009: The Ninth Leg — a playful interactive anatomy, gait, and balance monograph about a nine-legged spider in the 000–999 series. Bugs are free !!!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

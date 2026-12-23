@@ -1,0 +1,169 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-bug-blue: #0080FF;
+  --color-paper: #F6F7F9;
+  --color-ink: #111315;
+  --color-muted: #58606B;
+  --color-rule: #DFE3E8;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background-color: var(--color-paper);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.studio-grid {
+  background-image: radial-gradient(circle, rgba(17, 19, 21, 0.1) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.dashed-border-top {
+  border-top: 1.5px dashed rgba(17, 19, 21, 0.18);
+}
+
+.dashed-border-bottom {
+  border-bottom: 1.5px dashed rgba(17, 19, 21, 0.18);
+}
+
+@keyframes dash-march {
+  from {
+    stroke-dashoffset: 0;
+  }
+  to {
+    stroke-dashoffset: -48;
+  }
+}
+
+@keyframes dash-march-slow {
+  from {
+    stroke-dashoffset: 0;
+  }
+  to {
+    stroke-dashoffset: -36;
+  }
+}
+
+@keyframes dash-march-long {
+  from {
+    stroke-dashoffset: 0;
+  }
+  to {
+    stroke-dashoffset: -64;
+  }
+}
+
+@keyframes slug-glide {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes marquee-slide {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-dash-march {
+  animation: dash-march 1.8s linear infinite;
+}
+
+.animate-dash-march-slow {
+  animation: dash-march-slow 3s linear infinite;
+}
+
+.animate-dash-march-long {
+  animation: dash-march-long 1.4s linear infinite;
+}
+
+.animate-slug-glide {
+  animation: slug-glide 3.2s ease-in-out infinite;
+}
+
+.animate-marquee-slide {
+  animation: marquee-slide 28s linear infinite;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Smooth matte #0080FF Bug Ball: strictly faceless, limbless, non-glossy */
+.bug-ball-matte {
+  background-color: #0080FF;
+  background-image: radial-gradient(
+    circle at 34% 30%,
+    rgba(255, 255, 255, 0.11) 0%,
+    rgba(0, 128, 255, 0) 48%,
+    rgba(0, 38, 82, 0.22) 100%
+  );
+  border-radius: 9999px;
+}
+
+/* Tactile range sliders for playground controls */
+input[type="range"].studio-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 9999px;
+  background: #D6DCE3;
+  outline: none;
+}
+
+input[type="range"].studio-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background: #111315;
+  border: 2px solid #FFFFFF;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.22);
+  cursor: pointer;
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+input[type="range"].studio-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+}
+
+input[type="range"].studio-slider::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background: #111315;
+  border: 2px solid #FFFFFF;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.22);
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-dash-march,
+  .animate-dash-march-slow,
+  .animate-dash-march-long,
+  .animate-slug-glide,
+  .animate-marquee-slide {
+    animation: none !important;
+  }
+}

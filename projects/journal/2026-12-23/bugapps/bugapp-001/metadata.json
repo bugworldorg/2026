@@ -1,0 +1,6 @@
+{
+  "name": "BUGAPP-001",
+  "description": "BUGAPP-001: The dashed slug (Mia's bugapp-001). Release 001 of 000–999. Bugs are free !!! No tracking, no accounts, no payments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

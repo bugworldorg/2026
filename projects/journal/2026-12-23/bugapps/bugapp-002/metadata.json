@@ -1,0 +1,6 @@
+{
+  "name": "BUGAPP-002",
+  "description": "The Beetle Bandstand — Release BUGAPP-002 in the series of one thousand BUGAPPs numbered 000–999. Bugs are free !!!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

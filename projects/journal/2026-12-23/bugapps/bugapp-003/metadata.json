@@ -1,0 +1,6 @@
+{
+  "name": "BUGAPP-003",
+  "description": "BUGAPP-003 — The Department of Unnecessary Bug Inventions. Release 003 of the 000-999 BUGAPP series. Bugs are free !!!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

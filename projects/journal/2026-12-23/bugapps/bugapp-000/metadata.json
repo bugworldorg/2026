@@ -1,0 +1,6 @@
+{
+  "name": "BUGAPP-000",
+  "description": "BUGAPP-000 — The first bug. Release 1 of 1000 in the 000-999 series. Bugs are free !!!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

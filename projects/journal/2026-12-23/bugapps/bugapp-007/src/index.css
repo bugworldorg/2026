@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, Cambria, serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-noir-950: #0a0d12;
+  --color-noir-900: #11161f;
+  --color-noir-850: #161d28;
+  --color-noir-800: #1e2736;
+  --color-ink-100: #f3f5f8;
+  --color-ink-200: #d5dce6;
+  --color-ink-300: #a6b2c2;
+  --color-ink-400: #8795a8;
+  --color-bugball: #0080ff;
+  --color-brass: #c9a96e;
+  --color-brass-soft: #e2c896;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #0a0d12;
+    color: #f3f5f8;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: #0a0d12;
+    color: #f3f5f8;
+    overflow-x: hidden;
+  }
+
+  button,
+  a,
+  input {
+    outline-color: #0080ff;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible {
+    outline: 2px solid #0080ff;
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background-color: #0080ff;
+    color: #07111f;
+  }
+}
+
+.blueprint-grid {
+  background-image:
+    linear-gradient(to right, rgba(243, 245, 248, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(243, 245, 248, 0.045) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.dossier-paper {
+  background-image: radial-gradient(rgba(201, 169, 110, 0.045) 1px, transparent 0);
+  background-size: 20px 20px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

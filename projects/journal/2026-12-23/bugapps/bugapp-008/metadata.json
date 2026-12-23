@@ -1,0 +1,6 @@
+{
+  "name": "BUGAPP-008",
+  "description": "BUGAPP-008: The Infinity Grand Prix — a playful endless figure-eight bug race in the BUGAPP 000-999 series. Bugs are free !!!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

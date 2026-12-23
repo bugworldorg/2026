@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Barlow Condensed", "Arial Narrow", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --color-bug-blue: #0080ff;
+  --color-gp-red: #d93829;
+  --color-gp-ink: #141a17;
+  --color-gp-paper: #f4f6f2;
+  --color-gp-surface: #ffffff;
+  --color-gp-line: #d6dbd3;
+  --color-gp-muted: #525d57;
+  --color-gp-emerald: #15803d;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+  background-color: var(--color-gp-paper);
+  color: var(--color-gp-ink);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Checkered motorsport strip rendered purely in CSS */
+.checkered-strip {
+  background-image:
+    linear-gradient(45deg, #141a17 25%, transparent 25%),
+    linear-gradient(-45deg, #141a17 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #141a17 75%),
+    linear-gradient(-45deg, transparent 75%, #141a17 75%);
+  background-size: 16px 16px;
+  background-position: 0 0, 0 8px, 8px -8px, -8px 0;
+  background-color: #ffffff;
+}
+
+.checkered-strip-sm {
+  background-image:
+    linear-gradient(45deg, #141a17 25%, transparent 25%),
+    linear-gradient(-45deg, #141a17 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #141a17 75%),
+    linear-gradient(-45deg, transparent 75%, #141a17 75%);
+  background-size: 10px 10px;
+  background-position: 0 0, 0 5px, 5px -5px, -5px 0;
+  background-color: #ffffff;
+}
+
+/* Subtle diagonal track-paper hatch */
+.paper-grid {
+  background-image:
+    linear-gradient(to right, rgba(20, 26, 23, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(20, 26, 23, 0.035) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* Accessible focus ring */
+:focus-visible {
+  outline: 2px solid #0080ff;
+  outline-offset: 2px;
+}
+
+/* Custom hairline scrollbars for timing tower */
+.clean-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.clean-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.clean-scroll::-webkit-scrollbar-thumb {
+  background: rgba(20, 26, 23, 0.18);
+  border-radius: 9999px;
+}

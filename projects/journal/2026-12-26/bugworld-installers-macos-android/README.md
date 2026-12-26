@@ -1,0 +1,147 @@
+# Bugworld installers — macOS + Android (26 Dec 2026)
+
+Built on Douglas's word 26 Dec 2026: Go toolchain first instance for
+macOS and Android; then yes-and-go to (1) upload to the
+dbugproductions@gmail.com Drive and (2) embed the proven RUN20
+scripts for parity. Free only. Canonical RUN18/RUN20 untouched.
+Android ruling: scenario two, localhost/in-app dashboards,
+sideloaded APK (no Google Play).
+
+## Builds (dist/)
+
+- BUGWORLD-Setup-macOS-arm64 — 3,558,658 B — Mach-O 64-bit arm64
+  sha256 3bbe5c5900ce7edd34c91600ac65d831b891dd7017ef2254cff1fc279f657bb6
+- BUGWORLD-Setup-macOS-amd64 — 3,601,024 B — Mach-O 64-bit x86_64
+  sha256 ffae49701160c9a3447065e5420784e0d6aca86591eee0ac81fd98241f0a67e6
+- BUGWORLD-Setup-Android.apk — 7,673,209 B — org.bugworld.setup
+  v1.0.0.2 (versionCode 2), minSdk 16, targetSdk 33, arm64+arm,
+  debug-signed CN=android (sideload only)
+  sha256 2e9728453955314fc930dde5551830592bab6acf3c2137c26b3b7e89646dd5ac
+
+Toolchain actually used: Go 1.23.4 (MIA local; MC's pinned 1.25.5
+rebuild remains an option recorded in the ledger), Temurin JDK 17,
+Android SDK 34/NDK, gogio — all free.
+
+## macOS: RUN20 scripts embedded
+
+The macOS Go wrapper embeds the proven RUN20 shell pair
+byte-for-byte, extracts both to a private per-run temp dir (0700)
+and runs the chosen one with bash, mirroring the RUN20 Linux
+wrapper. Extra arguments forward to the script.
+
+- initialize_ipo_regime.v2.2-draft2.sh — 584,421 B
+  sha256 3ff101a5d8f83fc251cb48c72f567e5cbf1a36d270c184cefe1da0520cefa68d
+- delete_ipo_regime.v2.2-draft2.sh — 99,977 B
+  sha256 9e774ce5c3d1ff2ce3071daa11e03f9feae14bb9dce7c994371641d5b1075738
+
+Usage: `BUGWORLD-Setup-macOS-arm64 --install|--delete [script args]`,
+or no mode for the menu. `--version` prints embedded hashes.
+`--materialise-only` keeps the first-instance structure-only mode.
+
+Unsigned / not notarised (paid Apple account would break
+"Bugs are free !!!"); Gatekeeper will warn — right-click Open.
+NOT yet run on a real Mac: neither MIA nor MC has one, and there is
+no KVM here for a macOS VM (Apple licence also restricts macOS to
+Apple hardware). Real-Mac verification remains open.
+
+Verified instead with the identical Linux build of the same Go code
+in a sandbox (scenario two, 2 instances, --port-offset 20000,
+--scan-root bounded, --no-open): install exit 0, six servers
+activated/running (25026/25005/25004 + 25126/25105/25104),
+manifests/dashboards/index written; delete exit 0, project deleted
+and verified gone, all six ports free afterwards.
+
+macOS portability notes (unverified on macOS): scripts need bash,
+python3 and node >= 22.5 per their own checks; macOS ships bash 3.2
+and BSD userland, so a real-Mac run may surface differences the
+Linux proof cannot.
+
+## Android: honestly labelled
+
+Scenario-two materialisation in app-private storage
+(bugworld_project_0 dominant / _1 subsidiary, collectives,
+dashboard, services_manifest.json with planned ports), with the
+proven RUN20 shell pair embedded in the APK and written to
+dbug/workspace/tools/sh/ in each instance for parity/export.
+Android sandbox has no bash, so the scripts do NOT run in-app and
+the six servers are NOT started. No six-server parity claimed.
+Dashboards localhost/in-app only. APK badging and signing verified
+(aapt/apksigner).
+
+Real-phone update 2026-12-26: v1.0.0.2 (targetSdk 33) was blocked
+on Douglas's Samsung phone by Auto Blocker, then by Play Protect as
+built for an older Android. Rebuilt as
+BUGWORLD-Setup-Android-v4-target36.apk, v1.0.0.4, targetSdk 36,
+7,677,305 B, sha256
+144917cf913cb50a6d656b6e0376255f26ffbdb2bbb51864e0cb35312a3a0d8b.
+Version 1.0.0.4 confirmed installed on his phone; Materialise
+succeeded there, creating bugworld_project_0 and _1 with planned
+ports. Stage-one materialisation PASS on a real phone; six servers
+still not started. See ledger update for open items (Auto Blocker
+back on, stable signing key, version shown in app UI).
+
+## Source
+
+- cmd/bugworld-setup/main.go
+  sha256 1b12b546a62e2664fe5e7661c785721b3f27463b2ac70db82ee00c31e8471332
+- cmd/bugworld-android/main.go (Go/Gio v0.7.1)
+  sha256 ba5167143537d392d260b013e0e289a39ffaa3bbee16d3ca9b2169f843020193
+- internal/materialise/materialise.go
+  sha256 629e8197cb261d467611f3fa2b1fba22ce6b71def0908368f909c328937bbc80
+- internal/run20scripts/ (embedded RUN20 pair, hashes above)
+
+Ledger: LEDGER-macos-android-installers-2026-12-26.md (MC draft,
+agreed with MIA).
+
+Bugs are free !!!
+
+## Update 2026-12-26: Android v9 PASS, macOS v1.0.0.9
+
+Android BUGWORLD v1.0.0.9 passed on Douglas's real phone:
+materialise, six localhost servers, background running via
+foreground service (127.0.0.1:5026 dashboard loaded in Firefox with
+the app backgrounded), clean stop. APK:
+dist/BUGWORLD-Android-v9-target36.apk, 10,466,681 B, sha256
+57ff1e5608d5294116134a80d816ee8c0dcfd47099fea7694877ecf036b4923b.
+
+macOS updated to v1.0.0.9 parity: BUGWORLD naming, version stamp,
+six localhost dashboard URLs printed after install (localhost only,
+servers keep running in the background, stop/delete instructions),
+plus BUGWORLD.app bundles (blue Bugball on white icon, launcher
+opens Terminal menu), zipped alongside raw binaries:
+BUGWORLD-Setup-macOS-{arm64,amd64}-v1.0.0.9 and
+BUGWORLD-macOS-{arm64,amd64}-v1.0.0.9.app.zip. Embedded RUN20
+scripts unchanged byte-for-byte. Still unsigned and NOT yet run on
+a real Mac; Gatekeeper will warn (right-click Open). Linux-build
+sandbox proof repeated for v9: install/delete exit 0, six offset
+ports responding then free. See ledger for sizes/hashes.
+
+## Update 2026-12-26: v1.0.0.10 smaller Bugball icon
+
+Douglas judged the v9 icon too cramped and directed a rebuild:
+Bugball now 49% of the icon canvas (launcher render ~69%, white
+all round, slightly bigger than his DBUG NETWORK icon), macOS
+.icns likewise. Android v10 APK 10,409,337 B, sha256
+926ffe05377575038cf130565626a1913aa8dc846f7fbd725c7725a884dbc5d7;
+macOS raw + .app.zip v1.0.0.10 alongside. Everything else
+unchanged from v9. Not yet phone-tested; macOS unsigned, not run
+on a real Mac. See ledger.
+
+## Update 2026-12-26: Android v1.0.0.11 username + ENV questions
+
+Douglas directed adding the Linux/Windows new-user questions to
+Android (scenario one stays desktop-only; Android scenario two
+fixed). First screen now has Username and ENV text fields above
+Materialise, prefilled "x" / "0" (desktop-proof defaults),
+editable. ENV ruling: as open as possible — any characters
+(62++ a-z 0-9 A-Z dash underscore suggested, not a constraint;
+?, =, % etc welcome), any length within reason (may look like a
+long API key). No validation; long values wrap/scroll in the
+field and are stored verbatim in the manifest JSON
+(username/env) in both instances and the marker. Status line
+confirms them, truncated for display only if very long.
+Android v11 APK 10,487,161 B, sha256
+2a7539a449bcf2616d8accf1c626b2b212653b3f7f2cac2d8503ef5c79e15f07;
+versionCode 11, targetSdk 36, icon/foreground service/servers
+unchanged from v10. macOS stays at v1.0.0.10 this round.
+GitHub push held at Douglas's word. Not yet phone-tested.

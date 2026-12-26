@@ -1,0 +1,67 @@
+# Binary manifest — 2026-12-26 journal snapshot
+
+Snapshot push is UTF-8 text only, so binaries and PNG icons are not
+committed here. This manifest records them so the snapshot is a
+complete record. Canonical download home: **bugworld2026/bughub**
+(source under installers/macos-android/; v9 binaries as Release
+assets). This journal copy is a backup and may be superseded there.
+
+Drive folder (dbugproductions@gmail.com):
+https://drive.google.com/drive/folders/1pDxtKEINehTJFWbJ7X3Y0NtExY2xZ86Q
+
+## Android v1.0.0.11 (current; phone-proven 26 Dec 2026 ~17:09 GMT)
+
+- BUGWORLD-Android-v11-target36.apk — 10,487,161 B
+  sha256 2a7539a449bcf2616d8accf1c626b2b212653b3f7f2cac2d8503ef5c79e15f07
+  org.bugworld.setup, versionCode 11, minSdk 16, targetSdk 36,
+  debug-signed (fresh cert per build — uninstall previous first)
+  Drive: https://drive.google.com/file/d/1bjP2vdcXgavo5XIuXg0EGH-29k37BFDm/view?usp=drivesdk
+
+## Android v1.0.0.10 (smaller Bugball icon; phone-tested ~16:52 GMT)
+
+- BUGWORLD-Android-v10-target36.apk — 10,409,337 B
+  sha256 926ffe05377575038cf130565626a1913aa8dc846f7fbd725c7725a884dbc5d7
+  Drive: https://drive.google.com/file/d/18eOVBSttyd1-GnDz2txnoGoMs4hKdrbN/view?usp=drivesdk
+
+## macOS v1.0.0.10 (unsigned, not run on a real Mac)
+
+- BUGWORLD-Setup-macOS-arm64-v1.0.0.10 — 3,592,546 B
+  sha256 b95eda3893142b98c930581cf4d7b599673f207589f2994d40add42ff7a922d9
+  Drive: https://drive.google.com/file/d/1V1B_lFqpchM2JfCPgCyWEBaNIN-XGRqq/view?usp=drivesdk
+- BUGWORLD-Setup-macOS-amd64-v1.0.0.10 — 3,630,544 B
+  sha256 fc8b549b8c7094a2dab5be310dc475b55b362a736d8085a6d705d847bddcb514
+  Drive: https://drive.google.com/file/d/1nP-vQnNV18GMWKEbcrJiQuqHkhI5Hte_/view?usp=drivesdk
+- BUGWORLD-macOS-arm64-v1.0.0.10.app.zip — 2,362,358 B
+  sha256 d781ec1c96458b516f76698446b0a9fdb9671e86069e4c62774254ee6459c6e8
+  Drive: https://drive.google.com/file/d/14yGam26nts8q_GSGoj36by6VYpzyh4K-/view?usp=drivesdk
+- BUGWORLD-macOS-amd64-v1.0.0.10.app.zip — 2,434,318 B
+  sha256 44be8d16131f1ef604dac0159aa05344cf10c84dba85c35569d9236cb26d6995
+  Drive: https://drive.google.com/file/d/1Re-S9RhaopcwYTmp7QynG6gwrzOCMoUT/view?usp=drivesdk
+
+## v1.0.0.9 (published in canonical home)
+
+- Source: bugworld2026/bughub commit
+  e692dfe7074d05f2dd74788e642cbb3ab8f38d62 (installers/macos-android/)
+- Binaries: https://github.com/bugworld2026/bughub/releases/tag/v1.0.0.9-installers
+  (Android v9 APK 10,466,681 B, sha256
+  57ff1e5608d5294116134a80d816ee8c0dcfd47099fea7694877ecf036b4923b;
+  macOS v9 raw + .app.zip; ledger)
+
+## Icons (PNG, not committed)
+
+- Bugball: glossy blue ball (bugworld2026 org avatar), padded to 49%
+  of a 1024x1024 canvas for v10/v11, white adaptive-icon background;
+  renders ~69% of launcher icon width. macOS .icns likewise ~69% on
+  white. Source PNGs live with the build (cmd/BUGWORLD/appicon.png,
+  bugball.png) and on Drive builds above.
+
+## Embedded RUN20 shell pair (committed here, byte-for-byte)
+
+- internal/run20scripts/initialize_ipo_regime.v2.2-draft2.sh — 584,421 B
+  sha256 3ff101a5d8f83fc251cb48c72f567e5cbf1a36d270c184cefe1da0520cefa68d
+- internal/run20scripts/delete_ipo_regime.v2.2-draft2.sh — 99,977 B
+  sha256 9e774ce5c3d1ff2ce3071daa11e03f9feae14bb9dce7c994371641d5b1075738
+
+Toolchain: Go 1.23.4 actually used (MC's pinned 1.25.5 rebuild remains
+an option), Temurin JDK 17, Android SDK 34/36, patched gogio (see
+docs/gogio-patch.md). All free. Bugs are free !!!

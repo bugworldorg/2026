@@ -16,7 +16,7 @@ import (
 	"bugworld/installers/internal/run20scripts"
 )
 
-const version = "1.0.0.10"
+const version = "1.0.0.12"
 
 func dashboardURLs(offset int) string {
 	var b strings.Builder
@@ -56,6 +56,14 @@ Extra arguments are forwarded to the script, e.g.
   BUGWORLD-Setup --install --non-root --location "$HOME" --instances 2
   BUGWORLD-Setup --delete --project "$HOME/bugworld_project_0"
 With no mode, an interactive menu is shown.
+The installer asks username and ENV (environment, usual value 0).
+ENV suggestion: the FSC62++ BUGWORLD Alphabet (a-z, 0-9, A-Z,
+dash 63rd, underscore 64th), any length. Note: on desktop ENV is
+part of paths, so the proven RUN20 script enforces FSC62++;
+Android stores ENV in the manifest only, so there it is fully
+open to any characters.
+Note: the guided terminal added in v1.0.0.12 is an Android
+learning feature; on macOS you already have a real Terminal.
 
 Scenario two, six localhost servers (dashboards):
 %sLocalhost only. They keep running in the background after install.

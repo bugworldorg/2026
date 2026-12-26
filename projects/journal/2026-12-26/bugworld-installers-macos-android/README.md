@@ -124,7 +124,9 @@ all round, slightly bigger than his DBUG NETWORK icon), macOS
 .icns likewise. Android v10 APK 10,409,337 B, sha256
 926ffe05377575038cf130565626a1913aa8dc846f7fbd725c7725a884dbc5d7;
 macOS raw + .app.zip v1.0.0.10 alongside. Everything else
-unchanged from v9. Not yet phone-tested; macOS unsigned, not run
+unchanged from v9. Phone-tested 2026-12-26 ~16:52 GMT
+(Materialise + Start servers PASS); Douglas approved the icon
+("solved... should look just like that"). macOS unsigned, not run
 on a real Mac. See ledger.
 
 ## Update 2026-12-26: Android v1.0.0.11 username + ENV questions
@@ -134,7 +136,8 @@ Android (scenario one stays desktop-only; Android scenario two
 fixed). First screen now has Username and ENV text fields above
 Materialise, prefilled "x" / "0" (desktop-proof defaults),
 editable. ENV ruling: as open as possible — any characters
-(62++ a-z 0-9 A-Z dash underscore suggested, not a constraint;
+(FSC62++ BUGWORLD Alphabet a-z 0-9 A-Z dash 63rd underscore
+64th suggested, not a constraint;
 ?, =, % etc welcome), any length within reason (may look like a
 long API key). No validation; long values wrap/scroll in the
 field and are stored verbatim in the manifest JSON
@@ -143,5 +146,63 @@ confirms them, truncated for display only if very long.
 Android v11 APK 10,487,161 B, sha256
 2a7539a449bcf2616d8accf1c626b2b212653b3f7f2cac2d8503ef5c79e15f07;
 versionCode 11, targetSdk 36, icon/foreground service/servers
-unchanged from v10. macOS stays at v1.0.0.10 this round.
-GitHub push held at Douglas's word. Not yet phone-tested.
+unchanged from v10. Phone-proven 2026-12-26 ~17:09 GMT:
+Username x / ENV 0 fields, Materialise stored them, six servers
+running.
+
+## Update 2026-12-26: macOS v1.0.0.11 parity + three records
+
+Douglas ruled three records of the day's work: (1) the
+dbugproductions@gmail.com Drive, (2) bugworld2026/bughub
+(lifting his earlier hold on the GitHub push), (3) dated journal
+bugworldorg/2026 projects/journal/2026-12-26/. macOS rebuilt to
+v1.0.0.11 parity: version stamp/help/menu and .app Info.plist
+1.0.0.11, smaller Bugball icon retained, username/ENV questions
+already asked by the embedded RUN20 scripts. Honest ENV note:
+desktop ENV is part of paths, so the proven RUN20 script
+enforces FSC62++ (any length); Android ENV is manifest-only and
+fully open. Embedded RUN20 pair unchanged byte-for-byte.
+Linux sandbox proof repeated: install exit 0, six servers on
+25026/25005/25004 + 25126/25105/25104, delete exit 0, project
+gone, all six ports free. macOS still unsigned/unnotarised and
+NOT run on a real Mac; Gatekeeper will warn.
+
+- BUGWORLD-Setup-macOS-arm64-v1.0.0.11 — 3,592,578 B
+  sha256 41b41b3dd8a873ac0a0c086032722816c3cf398268ab96d47bd5dda74d731cf5
+- BUGWORLD-Setup-macOS-amd64-v1.0.0.11 — 3,630,576 B
+  sha256 8f10772d185c402f1c730e0ba72acdc3e6fad41dd741662c9425dea8d2ac3573
+- BUGWORLD-macOS-arm64-v1.0.0.11.app.zip — 2,362,577 B
+  sha256 79344ca9527c74e77e0fd899a441846db1c01a5e6fa52797786e26b7c50d5146
+- BUGWORLD-macOS-amd64-v1.0.0.11.app.zip — 2,435,160 B
+  sha256 0d4e696b3d1ef5242cdc47613621f264a774c1c5bb0945e83fd1e7de48ba08fa
+
+## Update 2026-12-26: Android v1.0.0.12 guided terminal
+
+Douglas directed building the terminal inside our own application
+(stage B of the learning path). The Android app now has a guided
+terminal panel: scrollable output, command input with Run button
+(Enter also runs), and tappable examples (help, ls,
+tree bugworld_project_0, manifest, ports, lessons). Buttons above
+show their terminal equivalents (Materialise → ls, Start servers
+→ ports).
+
+Safe allowlisted commands only, implemented in Go
+(internal/terminal) against the app-private Bugworld sandbox:
+help, ls, pwd, cd, cat (32 KB cap, binary refused), tree
+(depth/item capped), ports, status, manifest, echo, clear,
+whoami, lessons. No real shell, no exec of arbitrary binaries,
+no network; shell metacharacters rejected; path traversal,
+absolute paths outside virtual /Bugworld, and symlink escapes
+blocked (tested).
+
+Honest limit: this terminal alone cannot install Python or
+TypeScript dependencies — that needs embedded runtimes / a
+userland, a later stage (docs/terminal-options-2026-12-26.md).
+
+Android v12 APK 10,626,425 B, sha256
+2d9b32c67e6d4df3d8e71a2ea83173a44a5509264f81ae01a4afa21ba681f50a;
+versionCode 12, targetSdk 36, icon/foreground service/servers
+unchanged. NOT yet phone-tested. macOS rebuilt to v1.0.0.12
+parity (version stamp/help/menu + .app Info.plist; wrapper
+functionally unchanged, help notes the terminal is an Android
+learning feature), unsigned, not run on a real Mac.

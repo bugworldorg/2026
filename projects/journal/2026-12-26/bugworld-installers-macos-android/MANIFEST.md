@@ -9,7 +9,33 @@ assets). This journal copy is a backup and may be superseded there.
 Drive folder (dbugproductions@gmail.com):
 https://drive.google.com/drive/folders/1pDxtKEINehTJFWbJ7X3Y0NtExY2xZ86Q
 
-## Android v1.0.0.11 (current; phone-proven 26 Dec 2026 ~17:09 GMT)
+## Android + macOS v1.0.0.12 (current; guided terminal, NOT yet phone-tested)
+
+Android guided terminal (internal/terminal + tests; allowlisted
+help/ls/pwd/cd/cat/tree/ports/status/manifest/echo/clear/whoami/
+lessons, sandbox-confined). IPO/first-foundation context is in the
+journal README. Full hashes also in CHECKSUMS-v1.0.0.12.txt.
+
+- BUGWORLD-Android-v12-target36.apk — 10,626,425 B
+  sha256 2d9b32c67e6d4df3d8e71a2ea83173a44a5509264f81ae01a4afa21ba681f50a
+  org.bugworld.setup, versionCode 12, versionName 1.0.0.12,
+  label BUGWORLD, minSdk 16, targetSdk 36, debug-signed
+  (fresh cert per build — uninstall previous first)
+  Drive: https://drive.google.com/file/d/1JBJABfaJu7droxOm2g_9wX19agA-QXet/view?usp=drivesdk
+- BUGWORLD-Setup-macOS-arm64-v1.0.0.12 — 3,592,578 B
+  sha256 b7a8a7514ecb1228c67cef713eb325c33675da744b8b110ded6f8e6c9c6ae3b3
+- BUGWORLD-Setup-macOS-amd64-v1.0.0.12 — 3,630,576 B
+  sha256 36201302fdc29350bbdc6ad12aa76d29631caac7d54dd964fe98ddf76ebeb3bd
+- BUGWORLD-macOS-arm64-v1.0.0.12.app.zip — 2,362,613 B
+  sha256 59e610836beaa2b5dfaf5b4c03769455105d8d88aa2a50bc0954d15f4ec69d26
+- BUGWORLD-macOS-amd64-v1.0.0.12.app.zip — 2,435,242 B
+  sha256 efb9bc72eb41e7bd6881b9f67ab1d0ccd15f64d9f4c746094316053771dd9847
+  macOS v12 unsigned/unnotarised, not run on a real Mac.
+  (Individual Drive file links for the macOS v12 binaries were not
+  in the local ledger at snapshot time; they are in the Drive
+  folder above.)
+
+## Android v1.0.0.11 (phone-proven 26 Dec 2026 ~17:09 GMT)
 
 - BUGWORLD-Android-v11-target36.apk — 10,487,161 B
   sha256 2a7539a449bcf2616d8accf1c626b2b212653b3f7f2cac2d8503ef5c79e15f07
@@ -50,7 +76,7 @@ https://drive.google.com/drive/folders/1pDxtKEINehTJFWbJ7X3Y0NtExY2xZ86Q
 ## Icons (PNG, not committed)
 
 - Bugball: glossy blue ball (bugworld2026 org avatar), padded to 49%
-  of a 1024x1024 canvas for v10/v11, white adaptive-icon background;
+  of a 1024x1024 canvas for v10/v11/v12, white adaptive-icon background;
   renders ~69% of launcher icon width. macOS .icns likewise ~69% on
   white. Source PNGs live with the build (cmd/BUGWORLD/appicon.png,
   bugball.png) and on Drive builds above.

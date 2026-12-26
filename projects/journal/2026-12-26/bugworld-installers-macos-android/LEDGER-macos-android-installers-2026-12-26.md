@@ -570,3 +570,118 @@ Upload completed 2026-12-26: APK (10,487,161 B) and ledger v11
 copy (30,963 B) present in Drive folder alongside earlier files,
 sizes matching local, nothing overwritten. This line is
 local-only; Drive ledger copy predates it.
+
+## Update 2026-12-26 (MIA, phone proofs + macOS v1.0.0.11 + three records)
+
+Phone proofs after the sections above: v1.0.0.10 installed/open,
+Materialise + Start servers PASS ~16:52 GMT; Douglas approved
+the smaller-Bugball icon ("solved the problem of what it should
+look like"). v1.0.0.11 phone-proven ~17:09 GMT: Username x /
+ENV 0 fields shown, Materialise stored them, six servers
+running. ENV alphabet named by Douglas: FSC62++ BUGWORLD
+Alphabet (a-z, 0-9, A-Z, dash 63rd, underscore 64th), suggested
+not a constraint on Android.
+
+Three records ruling: Douglas wants the day's work in
+(1) dbugproductions@gmail.com Drive, (2) bugworld2026/bughub
+(earlier hold lifted), (3) dated journal bugworldorg/2026
+projects/journal/2026-12-26/ (separate agent; journal commit
+cc497073a85884a4695dd792a333ead63b203da0 recorded by MIA).
+
+macOS rebuilt to v1.0.0.11 parity at Douglas's direction:
+version stamp/help/menu + .app Info.plist 1.0.0.11, smaller
+Bugball icon retained, username/ENV questions already in the
+embedded RUN20 scripts. Honest ENV discrepancy: the proven
+RUN20 script enforces FSC62++ for desktop ENV (it is part of
+paths; any length, spaces stripped) — wrapper help now states
+this and the FSC62++ suggestion; Android ENV remains fully
+open (manifest-only). Embedded RUN20 pair unchanged
+(3ff101a5...a68d / 9e774ce5...5738). Go 1.23.4.
+
+- dist/BUGWORLD-Setup-macOS-arm64-v1.0.0.11 — 3,592,578 B, Mach-O arm64
+  sha256 41b41b3dd8a873ac0a0c086032722816c3cf398268ab96d47bd5dda74d731cf5
+- dist/BUGWORLD-Setup-macOS-amd64-v1.0.0.11 — 3,630,576 B, Mach-O x86_64
+  sha256 8f10772d185c402f1c730e0ba72acdc3e6fad41dd741662c9425dea8d2ac3573
+- dist/BUGWORLD-macOS-arm64-v1.0.0.11.app.zip — 2,362,577 B
+  sha256 79344ca9527c74e77e0fd899a441846db1c01a5e6fa52797786e26b7c50d5146
+- dist/BUGWORLD-macOS-amd64-v1.0.0.11.app.zip — 2,435,160 B
+  sha256 0d4e696b3d1ef5242cdc47613621f264a774c1c5bb0945e83fd1e7de48ba08fa
+
+Verification: identical Linux build sandbox proof (scenario
+two, --port-offset 20000, bounded --scan-root, --no-open):
+install exit 0, six servers responding on 25026/25005/25004 +
+25126/25105/25104, printed URLs correct; delete exit 0 (after
+DELETE BUGWORLD PROJECT confirmation), project verified gone,
+all six ports free. macOS unsigned/unnotarised, NOT run on a
+real Mac. Drive upload (macOS v11 x4, source snapshot zip,
+ledger) and bughub source push + Release v1.0.0.11-installers
+follow under the three-records ruling; result lines may postdate
+copies of this ledger.
+
+Result 2026-12-26: Drive uploads verified (macOS v11 x4,
+source zip 646,484 B sha256
+c860b6837a5a79483031f64d706221fb271623d72dd3313edaa818bf2c276322,
+checksums, ledger v11-final). bughub source pushed main commit
+82030aefed4cc9e634951aff26e5b837245b0886 (20 text files),
+read back verified. Release v1.0.0.11-installers pending
+browser asset upload. This result line is local-only.
+
+## Update 2026-12-26 (MIA, v1.0.0.12 guided terminal)
+
+Douglas directed: "let's do it within our own application. Can
+you create a terminal?" Stage B guided terminal in the Android
+app: scrollable output (400-line cap, auto-scroll to end),
+command input + Run button (Enter submits), tappable examples
+help / ls / tree bugworld_project_0 / manifest / ports /
+lessons. Main-screen buttons caption their terminal equivalents
+(Materialise -> ls, Start servers -> ports). Page now scrolls.
+
+internal/terminal: safe allowlisted commands only — help, ls,
+pwd, cd, cat (32 KB cap, binary refused), tree (depth 4, 300
+items), ports, status, manifest, echo, clear, whoami, lessons —
+implemented in Go against the app-private sandbox root, virtual
+paths under /Bugworld. No real shell, no exec, no network;
+shell metacharacters (; | & < > ` $ \) rejected outside quotes;
+traversal above root, absolute paths outside /Bugworld, and
+symlink escapes blocked. Username/ENV fields, Materialise/
+Start/Stop/Delete, icon, foreground service, six servers
+unchanged. Honest limit recorded in-app docs: terminal alone
+cannot install Python/TypeScript dependencies; needs embedded
+runtimes/userland (later stage).
+
+- dist/BUGWORLD-Android-v12-target36.apk — 10,626,425 B
+  sha256 2d9b32c67e6d4df3d8e71a2ea83173a44a5509264f81ae01a4afa21ba681f50a
+  org.bugworld.setup, versionCode 12, versionName 1.0.0.12,
+  label BUGWORLD, minSdk 16, targetSdk 36, five permissions
+  incl. FOREGROUND_SERVICE_SPECIAL_USE, apksigner PASS debug
+  CN=android, fresh cert a833ade3...8c35 (uninstall v11 first).
+- dist/BUGWORLD-Setup-macOS-arm64-v1.0.0.12 — 3,592,578 B
+  sha256 b7a8a7514ecb1228c67cef713eb325c33675da744b8b110ded6f8e6c9c6ae3b3
+- dist/BUGWORLD-Setup-macOS-amd64-v1.0.0.12 — 3,630,576 B
+  sha256 36201302fdc29350bbdc6ad12aa76d29631caac7d54dd964fe98ddf76ebeb3bd
+- dist/BUGWORLD-macOS-arm64-v1.0.0.12.app.zip — 2,362,613 B
+  sha256 59e610836beaa2b5dfaf5b4c03769455105d8d88aa2a50bc0954d15f4ec69d26
+- dist/BUGWORLD-macOS-amd64-v1.0.0.12.app.zip — 2,435,242 B
+  sha256 efb9bc72eb41e7bd6881b9f67ab1d0ccd15f64d9f4c746094316053771dd9847
+
+macOS v1.0.0.12 parity: version stamp/help/menu + .app
+Info.plist 1.0.0.12, wrapper functionally unchanged, help notes
+guided terminal is an Android learning feature. Go 1.23.4,
+unsigned/unnotarised, NOT run on a real Mac.
+
+Verification: go test ./internal/... PASS (incl. new terminal
+tests: allowlist rejection, metacharacters, ls/cd/pwd/cat/tree,
+traversal + symlink escapes blocked, cat cap/binary, ports/
+status/manifest/whoami/lessons, not-materialised), go vet
+clean, gofmt clean; aapt2 badging + apksigner PASS; embedded
+RUN20 hashes unchanged 3ff101a5...a68d / 9e774ce5...5738;
+Linux sandbox proof repeated (test-sandbox-v12): install exit
+0, six servers responding 25026/25005/25004 + 25126/25105/
+25104, delete exit 0, project gone, all six ports free.
+v12 NOT yet phone-tested. Drive upload follows; GitHub/
+Release/journal records held until phone proof + Douglas's word.
+Upload completed 2026-12-26: APK, macOS v12 x4, ledger v12
+copy (37,075 B) and CHECKSUMS-v1.0.0.12.txt present in Drive
+folder alongside earlier files, sizes matching local, nothing
+overwritten. This line is local-only; Drive ledger copy
+predates it.

@@ -259,7 +259,31 @@ rebuilt to v1.0.0.13 parity (raw + .app.zip, Info.plist 1.0.0.13),
 unsigned/unnotarised, not run on a real Mac. Checksums:
 CHECKSUMS-v1.0.0.13.txt. Embedded RUN20 pair unchanged.
 
+## v1.0.0.14 record (26 Dec 2026)
 
-## v1.0.0.14 (26 Dec 2026)
+Douglas phone-tested v13 installed/open, guided terminal visible,
+but display too big and terminal Run button at bottom unreachable.
+v14 layout fix: smaller theme text (13sp), compact header/buttons/
+status, 16dp border padding all round, terminal output capped
+150dp, smaller example buttons, input+Run reachable. All
+functionality kept. Android versionCode 14, permanently signed
+(cert 7d7d0647...ac0be4, apksigner PASS) — overwrite test over
+v13, data should survive, pending Douglas test. APK 10,634,619 B
+sha256 d2182001b391c7cacdac2f4fdeb459cf2227998d7417ed65077ded9950ab9cde.
+macOS v1.0.0.14 parity, unsigned, not run on a real Mac.
+go test ./internal/... PASS, vet clean, RUN20 hashes unchanged.
 
-Douglas phone-tested v13 installed/open, terminal visible, display too big / Run unreachable. v14 layout fix, permanently signed, overwrite over v13 pending test. APK 10,634,619 B sha256 d2182001b391c7cacdac2f4fdeb459cf2227998d7417ed65077ded9950ab9cde, Drive https://drive.google.com/file/d/17FVi5ZFkBY42yAxvbBuJz8M9tSTQD_Dw/view?usp=drivesdk . macOS v14 parity unsigned unverified. Binaries in Drive folder + bughub Release (parent browser step).
+## v1.0.0.15 record (26 Dec 2026)
+
+v14 phone-proven 19:30-19:35 GMT: layout fits one screen with
+border padding and Run reachable, Materialise succeeded, terminal
+ls listed both projects + marker, six servers running, ports
+listed all six. Overwrite NOT yet proven: Douglas manually
+uninstalled v13 before v14. v15 adds a Copy output button by the
+terminal (Gio clipboard write, feedback "Copied"); installing v15
+over v14 is the overwrite test. Android versionCode 15,
+permanently signed (cert 7d7d0647...ac0be4, apksigner PASS).
+APK 10,634,619 B sha256
+dfcd4ce0c9490a6f8930b00bab42e7dc6f115fc7de72ecc683d6ebd1142e47e1.
+macOS v1.0.0.15 parity, unsigned, not run on a real Mac.
+go test ./internal/... PASS, vet clean, RUN20 hashes unchanged.

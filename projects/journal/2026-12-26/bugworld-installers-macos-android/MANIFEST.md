@@ -105,3 +105,7 @@ docs/gogio-patch.md). All free. Bugs are free !!!
 ## v1.0.0.14 (26 Dec 2026)
 
 Douglas phone-tested v13 installed/open, terminal visible, display too big / Run unreachable. v14 layout fix, permanently signed, overwrite over v13 pending test. APK 10,634,619 B sha256 d2182001b391c7cacdac2f4fdeb459cf2227998d7417ed65077ded9950ab9cde, Drive https://drive.google.com/file/d/17FVi5ZFkBY42yAxvbBuJz8M9tSTQD_Dw/view?usp=drivesdk . macOS v14 parity unsigned unverified. Binaries in Drive folder + bughub Release (parent browser step).
+
+## v1.0.0.15 binaries (26 Dec 2026)
+- BUGWORLD-Android-v15-target36.apk 10634619 B sha256 dfcd4ce0c9490a6f8930b00bab42e7dc6f115fc7de72ecc683d6ebd1142e47e1 Drive https://drive.google.com/file/d/1xQ27T8SxVrofW9N7zLphs6Zl8maKo-yd/view?usp=drivesdk
+- macOS arm64/amd64 raw + app.zip v1.0.0.15 hashes in CHECKSUMS-v1.0.0.15.txt, Drive folder https://drive.google.com/drive/folders/1pDxtKEINehTJFWbJ7X3Y0NtExY2xZ86Q

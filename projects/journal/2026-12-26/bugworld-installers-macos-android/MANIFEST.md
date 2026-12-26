@@ -100,3 +100,8 @@ docs/gogio-patch.md). All free. Bugs are free !!!
 - BUGWORLD-macOS-arm64-v1.0.0.13.app.zip 2362610 B sha256 1f954a092cf35b114aa138e80bd285ec10560f659687ff9b1b1d573ec9ece4e1 Drive https://drive.google.com/file/d/1JZ_njVePlmO3ZlijdP6xCUpXq5oqZaaC/view?usp=drivesdk
 - BUGWORLD-macOS-amd64-v1.0.0.13.app.zip 2435242 B sha256 3aeb12e27052d62608aaac7efde9dc527732444ac6de548ca697edd84d6e7840 Drive https://drive.google.com/file/d/1joNTK1Yf65BjAh6rG21jJ0bfm69NCyVW/view?usp=drivesdk
 - CHECKSUMS-v1.0.0.13.txt Drive https://drive.google.com/file/d/1m9GoLqPrtB6Uvbc4ieVvNbqmpennFWNh/view?usp=drivesdk
+
+
+## v1.0.0.14 (26 Dec 2026)
+
+Douglas phone-tested v13 installed/open, terminal visible, display too big / Run unreachable. v14 layout fix, permanently signed, overwrite over v13 pending test. APK 10,634,619 B sha256 d2182001b391c7cacdac2f4fdeb459cf2227998d7417ed65077ded9950ab9cde, Drive https://drive.google.com/file/d/17FVi5ZFkBY42yAxvbBuJz8M9tSTQD_Dw/view?usp=drivesdk . macOS v14 parity unsigned unverified. Binaries in Drive folder + bughub Release (parent browser step).

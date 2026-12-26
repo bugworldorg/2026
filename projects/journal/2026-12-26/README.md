@@ -73,3 +73,8 @@ One last uninstall from debug-signed builds, then overwrites.
 NOT yet phone-tested (v12 also not yet). macOS v1.0.0.13 parity,
 unsigned, not run on a real Mac. Binaries in MANIFEST/Drive;
 snapshot is text only, no keystore/password anywhere in repo.
+
+
+## v1.0.0.14 (26 Dec 2026)
+
+Douglas phone-tested v13 installed/open, terminal visible, display too big / Run unreachable. v14 layout fix, permanently signed, overwrite over v13 pending test. APK 10,634,619 B sha256 d2182001b391c7cacdac2f4fdeb459cf2227998d7417ed65077ded9950ab9cde, Drive https://drive.google.com/file/d/17FVi5ZFkBY42yAxvbBuJz8M9tSTQD_Dw/view?usp=drivesdk . macOS v14 parity unsigned unverified. Binaries in Drive folder + bughub Release (parent browser step).

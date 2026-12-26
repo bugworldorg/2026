@@ -60,3 +60,16 @@ bugworld-installers-macos-android/LEDGER-macos-android-installers-2026-12-26.md
 predate any later phone proof recorded above).
 
 Bugs are free !!!
+
+## Update: v1.0.0.13 first permanently signed (26 Dec 2026)
+
+Android v1.0.0.13 (versionCode 13), same guided terminal as v12,
+first build signed with the permanent release key
+(cert SHA-256 7d7d0647d369fb5618242c6d7482d91a93bf77dfcb74d19d36e2684678ac0be4).
+APK 10,630,523 B, sha256
+881e8105f254dc526fc765ec5c40df42aa79ed9ef4a5d39d086eb04573da2773,
+Drive https://drive.google.com/file/d/1lAzXizaQ9kcKo1hR8FddgqcBC-rdiYtr/view?usp=drivesdk
+One last uninstall from debug-signed builds, then overwrites.
+NOT yet phone-tested (v12 also not yet). macOS v1.0.0.13 parity,
+unsigned, not run on a real Mac. Binaries in MANIFEST/Drive;
+snapshot is text only, no keystore/password anywhere in repo.

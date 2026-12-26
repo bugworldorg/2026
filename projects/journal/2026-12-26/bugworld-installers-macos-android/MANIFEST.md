@@ -91,3 +91,12 @@ journal README. Full hashes also in CHECKSUMS-v1.0.0.12.txt.
 Toolchain: Go 1.23.4 actually used (MC's pinned 1.25.5 rebuild remains
 an option), Temurin JDK 17, Android SDK 34/36, patched gogio (see
 docs/gogio-patch.md). All free. Bugs are free !!!
+
+## v1.0.0.13 binaries (26 Dec 2026, text snapshot excludes binaries)
+
+- BUGWORLD-Android-v13-target36.apk 10630523 B sha256 881e8105f254dc526fc765ec5c40df42aa79ed9ef4a5d39d086eb04573da2773 signer cert 7d7d0647d369fb5618242c6d7482d91a93bf77dfcb74d19d36e2684678ac0be4 Drive https://drive.google.com/file/d/1lAzXizaQ9kcKo1hR8FddgqcBC-rdiYtr/view?usp=drivesdk
+- BUGWORLD-Setup-macOS-arm64-v1.0.0.13 3592578 B sha256 96125af1e322518cbe897b8c93997ff767c18dcd6077eddaf6b4905d5c912e93 Drive https://drive.google.com/file/d/1y4cBCJoMmzQ9yBZgtut-qZE-3E6I6uKp/view?usp=drivesdk
+- BUGWORLD-Setup-macOS-amd64-v1.0.0.13 3630576 B sha256 89675b4ae53f00caf2795f690ca6273ef665b525511e30af0c258fccfa4262c3 Drive https://drive.google.com/file/d/1jDXU5YDcM9pfXS4JEuVihsCuW9oGY1XN/view?usp=drivesdk
+- BUGWORLD-macOS-arm64-v1.0.0.13.app.zip 2362610 B sha256 1f954a092cf35b114aa138e80bd285ec10560f659687ff9b1b1d573ec9ece4e1 Drive https://drive.google.com/file/d/1JZ_njVePlmO3ZlijdP6xCUpXq5oqZaaC/view?usp=drivesdk
+- BUGWORLD-macOS-amd64-v1.0.0.13.app.zip 2435242 B sha256 3aeb12e27052d62608aaac7efde9dc527732444ac6de548ca697edd84d6e7840 Drive https://drive.google.com/file/d/1joNTK1Yf65BjAh6rG21jJ0bfm69NCyVW/view?usp=drivesdk
+- CHECKSUMS-v1.0.0.13.txt Drive https://drive.google.com/file/d/1m9GoLqPrtB6Uvbc4ieVvNbqmpennFWNh/view?usp=drivesdk
